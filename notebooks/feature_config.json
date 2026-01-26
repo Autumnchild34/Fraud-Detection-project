@@ -1,0 +1,42 @@
+{
+    "numerical_features": [
+        "RiskScore",
+        "LoginAttempts",
+        "TransactionVelocity",
+        "TransactionAmount",
+        "AmountDeviation",
+        "AvgTransactionAmount",
+        "TimeSinceLastTransaction",
+        "TransactionDuration",
+        "TransactionCount",
+        "CustomerAge",
+        "AccountBalance",
+        "TransactionHour",
+        "TransactionDayOfWeek",
+        "IsWeekend"
+    ],
+    "categorical_features": [
+        "Channel",
+        "CustomerOccupation",
+        "HourCategory"
+    ],
+    "all_features": [
+        "RiskScore",
+        "LoginAttempts",
+        "TransactionVelocity",
+        "TransactionAmount",
+        "AmountDeviation",
+        "AvgTransactionAmount",
+        "TimeSinceLastTransaction",
+        "TransactionDuration",
+        "TransactionCount",
+        "CustomerAge",
+        "AccountBalance",
+        "TransactionHour",
+        "TransactionDayOfWeek",
+        "IsWeekend",
+        "Channel",
+        "CustomerOccupation",
+        "HourCategory"
+    ]
+}
