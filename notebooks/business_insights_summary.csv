@@ -1,0 +1,11 @@
+Metric,Value
+Total Transactions,2512
+Unique Accounts,495
+Average Transaction Amount,$283.62
+Average Risk Score,0.222
+High-Risk Transactions,180 (7.17%)
+Peak Transaction Hour,16:00
+Highest Risk Channel,ATM (0.224)
+Highest Risk Occupation,Doctor (0.224)
+Average Login Attempts,1.12
+Average Transaction Velocity,-0.03
